@@ -1,0 +1,26 @@
+[package]
+name = "storage-manager"
+version.workspace = true
+edition.workspace = true
+description = "Storage manager for ToyDB"
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[[bench]]
+name = "slot"
+path = "benches/tuple_oriented_storage/slot.rs"
+harness = false
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+bytemuck.workspace = true
+criterion.workspace = true
+# tracing.workspace = true
+# tokio.workspace = true
+
+[dev-dependencies]
+# tokio-test = "0.4" 
