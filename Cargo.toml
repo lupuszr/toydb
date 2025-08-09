@@ -1,0 +1,41 @@
+[workspace]
+name = "toydb-workspace"
+version = "0.1.0"
+# Define workspace members (packages/crates)
+members = [
+    "crates/toydb-core",
+    "crates/toydb-server",
+    "crates/storage-manager"
+]
+
+
+# Workspace package metadata that can be inherited
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Viktor Pelle <vikpelle@gmail.com>"]
+license = "MIT"
+description = "ToyDB - A simple database implementation in Rust"
+repository = "https://github.com/yourusername/toydb"
+keywords = ["database", "rust", "toy"]
+categories = ["database"]
+
+# Exclude certain directories from the workspace
+# exclude = [
+#     "target",
+#     "**/*.rs.bk",
+# ]
+
+# Workspace-wide dependencies (shared across all crates)
+[workspace.dependencies]
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0.12"
+bytemuck = { version = "1.23.1", features = ["derive"]}
+tracing = "0.1"
+tracing-subscriber = "0.3"
+clap = { version = "4.0", features = ["derive"] }
+criterion = "0.7.0"
+
+
