@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 
-pub mod tuple_oriented_storage;
 pub mod buffer_pool;
+pub mod tuple_oriented_storage;
 
 pub struct StorageManager {}
 

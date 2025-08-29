@@ -6,6 +6,12 @@ pub mod slot;
 pub mod page_header;
 pub mod header_flags;
 pub mod page;
+pub mod tuple;
+pub mod schema;
+pub mod plan_builder;
+pub mod plan;
+pub mod types;
+pub mod row_vals;
 
 // +-----------------------------+
 // | Page Header (128B)      |
